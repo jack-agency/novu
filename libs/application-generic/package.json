@@ -79,7 +79,7 @@
     "cron-parser": "^4.9.0",
     "date-fns": "^2.29.2",
     "got": "^11.8.6",
-    "handlebars": "^4.7.7",
+    "handlebars": "^4.7.10",
     "i18next": "^23.7.6",
     "ioredis": "^5.2.4",
     "jsonwebtoken": "9.0.0",
