@@ -241,7 +241,7 @@
     "json-schema-to-ts": "^3.0.0",
     "liquidjs": "^10.20.0",
     "pluralize": "^8.0.0",
-    "sanitize-html": "^2.13.0"
+    "sanitize-html": "^2.18.2"
   },
   "nx": {
     "tags": [
